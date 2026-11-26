@@ -1,0 +1,12 @@
+feature,hazard_ratio_per_sd,ci_low,ci_high,p_value
+age,1.73,1.39,2.15,0.0
+serum_creatinine,1.38,1.2,1.59,0.0
+anaemia,1.25,1.02,1.55,0.0358
+high_blood_pressure,1.25,1.02,1.53,0.0292
+creatinine_phosphokinase,1.24,1.03,1.5,0.0258
+diabetes,1.07,0.86,1.33,0.5384
+smoking,1.06,0.84,1.33,0.637
+platelets,0.95,0.77,1.18,0.6473
+sex,0.89,0.7,1.13,0.3404
+serum_sodium,0.82,0.67,1.01,0.056
+ejection_fraction,0.56,0.44,0.72,0.0
