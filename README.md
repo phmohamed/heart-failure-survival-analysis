@@ -32,7 +32,7 @@ Cox model, hazard ratio per 1 standard deviation (`data/cox_model.csv`):
 
 - Small cohort from one place. 96 events is on the low side for 11 variables.
 - Cutoffs (EF 30%, creatinine 1.5, age 65) were chosen by me from common clinical thresholds, not tuned on this data.
-- I did a rough check of the proportional hazards assumption: the EF below 30% group has about twice the expected deaths in the first 100 days (27 vs 13) and also after day 100 (11 vs 3.2). Effect looks present throughout, but I did not run a formal Schoenfeld test.
+- I did a rough check of the proportional hazards assumption: the EF below 30% group has more deaths than expected both in the first 100 days (27 observed vs 13 expected) and after day 100 (11 vs 3.2). The effect looks present throughout, but I did not run a formal Schoenfeld test.
 - Hazard ratios are associations, not causal effects.
 - Cox implementation uses Breslow handling of ties and Newton-Raphson. I did not compare it against lifelines or R, so treat the third decimal with care.
 
